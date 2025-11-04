@@ -1,0 +1,68 @@
+/* Hook Visual Editor - Frontend Styles */
+
+/* Hook markers - hidden by default, shown in editor mode */
+.hve-hook-marker {
+    display: none !important;
+    position: relative;
+    border: 2px dashed #007cba;
+    padding: 10px;
+    margin: 5px 0;
+    background: rgba(0, 124, 186, 0.1);
+    border-radius: 4px;
+    font-size: 12px;
+    color: #007cba;
+    font-family: monospace;
+}
+
+.hve-hook-marker:before {
+    content: attr(data-hook);
+    position: absolute;
+    top: -8px;
+    left: 10px;
+    background: #007cba;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.hve-hook-marker.hve-highlight {
+    background: rgba(0, 124, 186, 0.2);
+    border-color: #005a87;
+    box-shadow: 0 0 10px rgba(0, 124, 186, 0.3);
+}
+
+.hve-hook-marker.hve-preview-active {
+    background: rgba(46, 180, 80, 0.1);
+    border-color: #46b450;
+}
+
+.hve-hook-marker.hve-preview-active:before {
+    background: #46b450;
+}
+
+/* Show markers when editor is active */
+body.hve-editor-active .hve-hook-marker {
+    display: block !important;
+}
+
+/* Admin bar adjustments when editor is active */
+body.hve-editor-active #wpadminbar {
+    display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 782px) {
+    .hve-hook-marker {
+        padding: 8px;
+        margin: 3px 0;
+    }
+
+    .hve-hook-marker:before {
+        top: -6px;
+        left: 8px;
+        font-size: 9px;
+        padding: 1px 4px;
+    }
+}

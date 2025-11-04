@@ -1,0 +1,82 @@
+/* Hook Visual Editor - Admin Styles */
+
+.hve-main-content .hve-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.hve-main-content h2 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.hve-main-content h3 {
+    color: #23282d;
+}
+
+.hve-main-content h4 {
+    color: #23282d;
+    margin-bottom: 10px;
+}
+
+.hve-hooks-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.hve-hook-category {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.hve-hook-category code {
+    background: #e1e1e1;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: monospace;
+}
+
+.hve-hook-category ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.hve-hook-category li {
+    margin-bottom: 5px;
+}
+
+.hve-settings-info {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.hve-settings-info h2 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.hve-settings-info ul {
+    padding-left: 20px;
+}
+
+.hve-settings-info li {
+    margin-bottom: 5px;
+}
+
+/* Admin bar link styling */
+#wpadminbar .hve-admin-bar-link {
+    background: #007cba !important;
+    color: #fff !important;
+}
+
+#wpadminbar .hve-admin-bar-link:hover {
+    background: #005a87 !important;
+}
